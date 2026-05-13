@@ -1,9 +1,0 @@
-services:
-  - type: web
-    name: html-to-pdf-api
-    runtime: docker
-    envVars:
-      - key: PORT
-        value: "3000"
-      - key: API_KEYS
-        sync: false
